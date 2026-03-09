@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>DNICK Example 2</title>
+  <link rel="stylesheet" href="../bootstrap/css/bootstrap.css"/>
+  <script src="../bootstrap/js/bootstrap.bundle.js"></script>
+  <style>
+    #homepage-main-section{
+      background: url("https://static.mycity.travel/manage/uploads/8/59/67650/1/vols-en-montgolfiere_1080.jpg");
+      background-size: cover;
+      background-position: center;
+      height: 500px;
+    }
+  </style>
+</head>
+<body>
+<div class="container-fluid">
+  <div class="d-flex flex-column row" id="homepage-main-section">
+    <nav class="navbar navbar-expand-lg navbar-dark px-5 w-100">
+      <div class="container-fluid mx-5">
+        <a class="navbar-brand" href="#">Home</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNavDropdown">
+          <ul class="navbar-nav">
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Flights
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Action</a></li>
+                <li><a class="dropdown-item" href="#">Another action</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="#">Something else here</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Planes
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Action</a></li>
+                <li><a class="dropdown-item" href="#">Another action</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="#">Something else here</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link text-light" href="#">About  Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-light">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <div class="d-flex flex-column align-items-center mt-5">
+      <p class="text-light text-center">Best Airline Company</p>
+      <hr class="w-25 text-light"/>
+      <p class="text-light display-4">Hot Air Balloon Rides</p>
+      <button class="btn btn-dark rounded-pill">Get your ticket</button>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="row row-gap-3 mt-3">
+      <div class="col-4 justify-content-center d-flex">
+        <div class="card bg-dark text-light border-danger" style="width: 18rem;">
+          <img src="https://i.pinimg.com/originals/fb/2c/c6/fb2cc6ac33d465d9438b89b370b17c0c.jpg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Card title</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+            <a href="#" class="btn btn-primary bg-dark border-danger text-danger">Go somewhere</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-4 justify-content-center d-flex">
+        <div class="card bg-dark text-light border-danger" style="width: 18rem;">
+          <img src="https://images.pexels.com/photos/3027216/pexels-photo-3027216.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Card title</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+            <a href="#" class="btn btn-primary bg-dark border-danger text-danger">Go somewhere</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-4 justify-content-center d-flex">
+        <div class="card bg-dark text-light border-danger" style="width: 18rem;">
+          <img src="https://i1.sndcdn.com/artworks-z8hMIxLXvofUbDcP-Y7hoXQ-t500x500.jpg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Card title</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+            <a href="#" class="btn btn-primary bg-dark border-danger text-danger">Go somewhere</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-4 justify-content-center d-flex">
+        <div class="card bg-dark text-light border-danger" style="width: 18rem;">
+          <img src="https://images.squarespace-cdn.com/content/v1/5b478be6c258b4b3222bbb08/1598564414340-L3YZZWT3JA1R1X1C6UV5/balloon+clear+day.jpg?format=500w" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Card title</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+            <a href="#" class="btn btn-primary bg-dark border-danger text-danger">Go somewhere</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="">
+      <form>
+        <div class="mb-3">
+          <label for="exampleInputEmail1" class="form-label">Code</label>
+          <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+        </div>
+        <div class="mb-3">
+          <label for="exampleInputPassword1" class="form-label">Date</label>
+          <input type="date" class="form-control" id="exampleInputPassword1">
+        </div>
+        <div class="mb-3">
+          <label for="exampleFormControlTextarea1" class="form-label">Problem explanation</label>
+          <textarea class="form-control" id="exampleFormControlTextarea1" placeholder="Some expl..." rows="2"></textarea>
+        </div>
+        <div class="mb-3">
+          <label for="exampleInputEmail1" class="form-label">Car</label>
+          <input type="email" class="form-control" id="exampleCar" aria-describedby="emailHelp">
+        </div>
+        <div class="mb-3">
+          <label for="exampleInputEmail1" class="form-label">Workshop</label>
+          <input type="email" class="form-control" id="exampleWorkshop" aria-describedby="emailHelp">
+        </div>
+        <button type="submit" class="btn btn-primary">Submit</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="bg-dark p-4 mt-3">
+    <p class="text-center text-light">©Copyright 2022 FINKI DNIC - All Rights Reserved</p>
+  </div>
+
+
+</div>
+</body>
+</html>
